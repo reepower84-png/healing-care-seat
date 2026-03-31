@@ -8,7 +8,7 @@ const NAV_ITEMS = [
   { id: "problem", label: "문제인식" },
   { id: "solution", label: "솔루션" },
   { id: "target", label: "대상" },
-  { id: "scenario", label: "사용장면" },
+  { id: "scenario", label: "추천" },
   { id: "trust", label: "신뢰인증" },
   { id: "reviews", label: "후기" },
   { id: "purchase", label: "구매" },
